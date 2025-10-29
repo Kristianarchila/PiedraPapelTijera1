@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Piedra, Papel o Tijera</title>
+  <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ 
+
+  <main id="board">
+    <h1 id="title_board" class="title message">¡Comencemos a Jugar!</h1>
+
+    <div id="player">
+      
+      <button id="piedra" class="card">
+        <img class="card-img" src="https://gastonpereyra.github.io/rock-scissor-paper/img/rock-icon-grey.png" alt="Piedra" />
+      </button>
+      <button id="papel" class="card">
+        <img class="card-img" src="https://gastonpereyra.github.io/rock-scissor-paper/img/paper-icon-grey.png" alt="Papel" />
+      </button>
+      <button id="tijera" class="card">
+        <img class="card-img" src="https://gastonpereyra.github.io/rock-scissor-paper/img/scissors-icon-grey.png" alt="Tijera" />
+      </button>
+    </div>
+
+    <div id="computer">
+      <h2 class="message">Computadora</h2>
+      <img id="comCard" class="card-img" src="https://gastonpereyra.github.io/rock-scissor-paper/img/com.png" alt="Computadora" />
+      <p id="eleccionComputadora" style="color: white; font-size: 1.2rem; margin-top: 1rem;">Esperando...</p>
+    </div>
+
+    <div id="result">
+      <h2 class="message">Resultados</h2>
+      <p>Jugados: <span id="jugados">0</span></p>
+      <p>Ganados: <span id="playerScore">0</span></p>
+      <p>Empates: <span id="draws">0</span></p>
+      <p>Perdidos: <span id="computerScore">0</span></p>
+
+      <p id="mensajeResultado" style="font-weight: bold; margin-top: 1rem;"></p>
+    </div>
+
+    <div id="historial">
+      <h2 class="message">🕹 Últimos 5 juegos</h2>
+      <ul id="history" class="historial-list"></ul>
+    </div>
+  </main>
+
+  <script src="PiedraPapelTijera.js"></script>
+</body>
+</html>

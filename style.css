@@ -1,0 +1,170 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+
+
+
+
+
+:root {
+  font-size: 1.5vmax;
+  font-family: 'Luckiest Guy', cursive;
+}
+
+body {
+  background: linear-gradient(rgb(81, 129, 192), gray, gray);
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+
+#board {
+  width: 90vw;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 1rem;
+  border: 0.25rem solid #1b1b1b;
+  border-radius: 15px;
+  background: #272525;
+  text-align: center;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;     /* Centrado vertical */
+  align-items: center;         /* Centrado horizontal */
+  box-sizing: border-box;      /* Asegura que padding no rompa layout */
+}
+
+.message {
+  border: 0.25rem solid rgb(58, 58, 58);
+  border-radius: 20px;
+  box-shadow: 0.5rem 0.5rem rgba(0,0,0,0.4);
+}
+
+#title.message {
+  width: 60vw;
+  margin: auto;
+  padding: 0.5em;
+  background: rgba(255, 255, 255, 0.8);
+  color: deeppink;
+  transform: translateY(1.5em);
+}
+
+#title_board.message {
+  background: rgba(105, 105, 105, 0.8);
+  color: deeppink;
+}
+
+#player .message {
+  background: rgba(255, 20, 145, 0.9);
+  color: white;
+}
+
+#computer, #comPlay .message {
+  background: rgba(0, 250, 154, 0.9);
+  color: white;
+   transform: scale(0.7); /* Escala el bloque completo */
+  margin-top: 1rem; 
+
+}
+
+#result .message {
+  background: rgba(65, 105, 225, 0.9);
+  color: white;
+}
+
+.title {
+  text-align: center;
+  text-decoration: underline;
+  word-spacing: 0.25rem;
+  letter-spacing: 0.15rem;
+  font-size: 3rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+#player {
+  width: 70vw;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.card {
+  width: 13vw;
+  height: 13vw;
+  padding: 0.25rem;
+  border: 0.25rem solid rgb(58, 58, 58);
+  border-radius: 50%;
+  background: rgba(255, 20, 145, 0.5);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card:hover {
+  background: rgba(255, 20, 145, 0.9);
+  color: white;
+  transform: scale(1.05);
+}
+
+.card-select {
+  border: 3px solid #00FF00; /* Verde para carta seleccionada */
+  transform: scale(1.1);
+}
+
+.card-img {
+  width: 10vw;
+  height: 10vw;
+  border-radius: 50%;
+  user-select: none;
+  pointer-events: none;
+}
+
+#computer {
+  margin-top: 2rem;
+  color: white;
+}
+
+#computer img {
+  width: 15vw;
+  height: 15vw;
+  border-radius: 50%;
+  border: 0.25rem solid rgb(58, 58, 58);
+  background: rgba(0, 250, 154, 0.5);
+}
+
+#result {
+  margin-top: 2rem;
+  font-size: 1.25rem;
+  color: white;
+}
+
+#mensajeResultado {
+  margin-top: 1rem;
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #FFD700; /* Dorado para destacar */
+  text-shadow: 1px 1px 3px black;
+}
+
+#historial {
+  margin-top: 2rem;
+  color: white;
+}
+
+.historial-list {
+  list-style: disc;
+  text-align: left;
+  margin-left: 2rem;
+  color: white;
+}
